@@ -1,4 +1,15 @@
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=30&duration=1000&pause=500&color=81C3D7&center=true&vCenter=true&multiline=true&width=1000&height=80&lines=Hello+World!;I'm+Laura.)](https://git.io/typing-svg)
+# Hello World, I'm Laura! 👋
+
+**Software Engineer at SAP, building things and exploring technology.**
+
+- 💻 Currently working with **JavaScript, TypeScript, Node.js, UI5, and SQL** at SAP.
+- 🤖 Interested in **Web Development, Artificial Intelligence and Machine Learning**.
+- 🎓 Information Systems student from Brazil.
+- 🌍 Always looking to learn something new and explore new places.
+
+### 🎲 Beyond the Code
+
+When I'm not coding, you'll probably find me reading fantasy or science fiction 📚, planning my next trip ✈️, studying languages 🇫🇷, or playing around with a new side project.
 
 ---
 
