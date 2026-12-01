@@ -18,7 +18,7 @@
 
 ### 🎲 Beyond the Code
 
-When I'm not coding, you'll probably find me reading fantasy or science fiction 📚, planning my next trip ✈️, studying languages 🇫🇷, or playing around with a new side project.
+When I'm not coding, you'll probably find me reading fantasy or science fiction, planning my next trip, studying languages, or playing around with a new side project.
 
 ---
 
