@@ -5,7 +5,8 @@
 - 💻 Currently working with **JavaScript, TypeScript, Node.js, UI5, and SQL** at SAP.
 - 🤖 Interested in **Web Development, Artificial Intelligence and Machine Learning**.
 - 🎓 Information Systems student and Electronics Technician from Brazil.
-- 🌍 Always looking to learn something new and explore new places.
+- 🌎 Languages: Portuguese, English, and French.
+- ✈️ Always looking to learn something new and explore new places.
 
 ### 🛠️ Tech Stack
 
