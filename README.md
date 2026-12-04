@@ -26,5 +26,5 @@
 When I'm not coding, you'll probably find me reading fantasy or science fiction, planning my next trip, studying languages, or playing around with a new side project.
 
 ---
-
+🌐 <a href="https://www.laurastreb.dev/">Check out my website!</a>
 📫 Let's connect on <a href="https://linkedin.com/in/laurastreb">LinkedIn</a>!
